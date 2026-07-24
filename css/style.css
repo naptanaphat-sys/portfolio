@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    aling-item: center;
+
+}
+.logo img {
+    width:200px;
+    height: auto;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+}
+
+.menu li{
+    margin-left: 10px;
+}
+.menu li a{
+    text-decoration: none;
+    color: rgb(75, 75, 158);
+}
+section.banner{
+    background-color: rgb(206, 148, 81);
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.banner .banner-info{
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+main{
+    display: flex;
+
+}
+
+main div{
+    padding: 20px;
+    justify-content: center;
+    text-align: center;
+}
+
+main div img{
+    width: auto;
+    min-height: 200px;
+}
+
+footer{
+    background-color: rgb(108, 154, 240);
+    color: rgb(49, 63, 75);
+    text-align: center;
+    padding: 10px;
+}
